@@ -1,0 +1,13 @@
+# Fdb version 4
+["pdflatex"] 1764849304.45323 "/Users/tiagoriosdarocha/Desktop/traducao-multiagentes/data/input/exemplo.tex" "exemplo.pdf" "exemplo" 1764849304.75229 2
+  "/Users/tiagoriosdarocha/Desktop/traducao-multiagentes/data/input/exemplo.tex" 1764849301.91561 1302 2b14bb03df29f153c4fae31cc09a6c1a ""
+  "/usr/local/texlive/2025basic/texmf-dist/web2c/texmf.cnf" 1739380943 42148 61becc7c670cd061bb319c643c27fdd4 ""
+  "/usr/local/texlive/2025basic/texmf-var/web2c/pdftex/pdflatex.fmt" 1762609170 2663820 a8b8f68d6c4ac15ca86f0c3a1b68e1b8 ""
+  "/usr/local/texlive/2025basic/texmf.cnf" 1741448314 628 81d1ada0f601fb1ffa62f1323192d946 ""
+  "exemplo.aux" 1764849296.4519 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "exemplo.tex" 1764849301.91561 1302 2b14bb03df29f153c4fae31cc09a6c1a ""
+  (generated)
+  "exemplo.aux"
+  "exemplo.log"
+  "exemplo.pdf"
+  (rewritten before read)
